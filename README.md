@@ -79,12 +79,12 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true">
-</div>
-
-<div align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=ykinx&theme=tokyonight&hide_border=true">
+  <a href="https://git.io/streak-stats">
+    <img
+      src="https://streak-stats.demolab.com/?user=ykinx&theme=shadow-orange&short_numbers=true&hide_longest_streak=true"
+      alt="GitHub Streak"
+    />
+  </a>
 </div>
 
 ---
